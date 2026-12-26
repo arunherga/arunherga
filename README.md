@@ -30,7 +30,7 @@ Terraform provider.
 
 ### 📦 Recent releases
 <!-- recent_releases starts -->
-[kgrep v4.0.0](https://github.com/arunherga/kgrep/releases/tag/v4.0.0) - 3 months ago
+[kgrep v4.0.0](https://github.com/arunherga/kgrep/releases/tag/v4.0.0) - 4 months ago
 <!-- recent_releases ends -->
 
 </td>
@@ -42,7 +42,7 @@ Terraform provider.
 
 [global-equity-intelligence](https://github.com/arunherga/global-equity-intelligence) - Python - today
 
-[arunherga.github.io](https://github.com/arunherga/arunherga.github.io) - TypeScript - 3 days ago
+[arunherga.github.io](https://github.com/arunherga/arunherga.github.io) - TypeScript - 4 days ago
 
 [docker-image-push](https://github.com/arunherga/docker-image-push) - Dockerfile - 3 months ago
 
